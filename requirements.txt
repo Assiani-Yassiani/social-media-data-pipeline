@@ -1,0 +1,19 @@
+
+
+# Web Scraping
+selenium>=4.16.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+requests>=2.31.0
+
+# Data Models
+pydantic>=2.5.0
+
+# Database
+pymongo>=4.6.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+
+# apache-airflow>=2.7.0  # Installé via Docker
